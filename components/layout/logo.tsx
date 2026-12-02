@@ -23,7 +23,7 @@ export function Logo({ className, compact = false }: LogoProps) {
         priority
         className={cn(
           "w-auto object-contain transition-opacity duration-300 group-hover:opacity-85",
-          compact ? "h-11" : "h-14 md:h-16"
+          compact ? "h-10" : "h-12 md:h-16"
         )}
       />
     </Link>

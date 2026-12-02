@@ -1,4 +1,5 @@
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import Image from "next/image";
 
 import { Reveal } from "@/components/animations/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -103,6 +104,19 @@ export function Contact() {
                   Prefere atendimento imediato? Chame no WhatsApp agora.
                 </span>
               </a>
+            </Reveal>
+
+            <Reveal delay={0.2}>
+              <div className="mt-6 w-full overflow-hidden rounded-2xl border border-gold-400/25 bg-ink-950 p-2 shadow-card">
+                <Image
+                  src="/images/cartao2.png"
+                  alt="Cartão de visita da Boavista Advocacia com contatos e endereço"
+                  width={682}
+                  height={365}
+                  sizes="(min-width: 1024px) 45vw, 100vw"
+                  className="h-auto w-full rounded-xl"
+                />
+              </div>
             </Reveal>
           </div>
 

@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { Target, Gem, MessageCircle } from "lucide-react";
 
 import { Reveal } from "@/components/animations/reveal";
+import { ProfileCarousel } from "@/components/sections/profile-carousel";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site";
@@ -23,41 +23,7 @@ export function Profile() {
       <div className="container-max grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         <div className="lg:sticky lg:top-28 h-fit space-y-8">
           <Reveal direction="right">
-            <div className="relative overflow-hidden rounded-2xl border border-gold-400/25 shadow-card">
-              <div className="relative">
-                <Image
-                  src={siteConfig.lawyer.photo}
-                  alt={`Retrato profissional de ${siteConfig.lawyer.name}`}
-                  width={590}
-                  height={641}
-                  quality={92}
-                  className="h-[440px] w-full object-cover md:h-[520px]"
-                  sizes="(min-width: 1024px) 40vw, 100vw"
-                />
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-ink-950/85 via-ink-950/10 to-transparent"
-                />
-                <div className="absolute inset-x-0 bottom-0 p-7">
-                  <h3 className="font-display text-2xl font-semibold text-ivory-100 md:text-3xl">
-                    {siteConfig.lawyer.name}
-                  </h3>
-                  <p className="mt-1 text-sm text-gold-400">
-                    {siteConfig.lawyer.role} · {siteConfig.lawyer.oab}
-                  </p>
-                  <ul className="mt-4 flex flex-wrap gap-2">
-                    {siteConfig.lawyer.specialities.map((speciality) => (
-                      <li
-                        key={speciality}
-                        className="rounded-md border border-white/10 bg-ink-950/60 px-3 py-1 text-[11px] text-ivory-100/80 backdrop-blur"
-                      >
-                        {speciality}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
+            <ProfileCarousel />
           </Reveal>
 
           <Reveal direction="right" delay={0.15}>

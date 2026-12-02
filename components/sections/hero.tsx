@@ -44,12 +44,12 @@ export function Hero() {
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center text-center">
           <div className="flex flex-col items-center">
             <Image
-              src="/images/logo-1.png"
+              src="/images/cartao1.png"
               alt="Cartão de visita Boavista Advocacia"
-              width={640}
-              height={352}
+              width={1774}
+              height={887}
               priority
-              className="h-auto w-full max-w-[280px] rounded-lg object-contain shadow-[0_18px_50px_-20px_rgba(0,0,0,0.8)] md:max-w-[360px]"
+              className="h-auto w-full max-w-[clamp(300px,80vw,620px)] rounded-lg object-contain shadow-[0_18px_50px_-20px_rgba(0,0,0,0.8)]"
             />
             <p className="mt-4 font-display text-[clamp(1.5rem,3vw,2.3rem)] font-semibold tracking-wide text-gradient-gold">
               Boavista Advocacia

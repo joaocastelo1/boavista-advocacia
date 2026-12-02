@@ -1,4 +1,5 @@
 import { Hero } from "@/components/sections/hero";
+import { QuickHelp } from "@/components/sections/quick-help";
 import { About } from "@/components/sections/about";
 import { Profile } from "@/components/sections/profile";
 import { Areas } from "@/components/sections/areas";
@@ -15,6 +16,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <QuickHelp />
       <About />
       <Profile />
       <Areas />

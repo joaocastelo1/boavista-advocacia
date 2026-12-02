@@ -6,6 +6,7 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { WhatsAppFloat } from "@/components/layout/whatsapp-float";
 import { BackToTop } from "@/components/layout/back-to-top";
+import { MobileActionBar } from "@/components/layout/mobile-action-bar";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -50,6 +51,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="conteudo">{children}</main>
 
         <Footer />
+        <div
+          aria-hidden="true"
+          className="h-[calc(4.5rem+env(safe-area-inset-bottom))] md:hidden"
+        />
+        <MobileActionBar />
         <WhatsAppFloat />
         <BackToTop />
         <Toaster position="top-right" richColors closeButton />

@@ -21,7 +21,7 @@ export function BackToTop() {
         y: scrolled ? 0 : 20,
       }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed right-5 bottom-24 z-40 md:right-8 md:bottom-28"
+      className="fixed right-5 bottom-[calc(6rem+env(safe-area-inset-bottom))] z-40 md:right-8 md:bottom-28"
     >
       <button
         type="button"

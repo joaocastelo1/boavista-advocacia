@@ -14,6 +14,7 @@ export const sectionIds = {
   home: "home",
   sobre: "sobre",
   perfil: "perfil",
+  situacoes: "situacoes",
   areas: "areas",
   diferenciais: "diferenciais",
   comoFunciona: "como-funciona",

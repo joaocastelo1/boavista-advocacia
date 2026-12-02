@@ -18,7 +18,7 @@ export function WhatsAppFloat() {
         y: scrolled ? 0 : 20,
       }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed right-5 bottom-5 z-40 md:right-8 md:bottom-8"
+      className="fixed right-5 bottom-5 z-40 max-md:hidden md:right-8 md:bottom-8"
     >
       <a
         href={siteConfig.whatsappUrl}

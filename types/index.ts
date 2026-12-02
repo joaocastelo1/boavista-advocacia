@@ -19,6 +19,14 @@ export type Area = {
   icon: LucideIcon;
 };
 
+export type Situation = {
+  slug: string;
+  title: string;
+  category: string;
+  href: string;
+  icon: LucideIcon;
+};
+
 export type Differencial = {
   title: string;
   description: string;

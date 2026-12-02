@@ -33,13 +33,13 @@ export const siteConfig = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "bruno@boavistaadvocacia.com.br",
 
   address: {
-    street: "Rua Cônego Medonça, 352",
-    district: "Girassol Center I – Box 16",
+    street: "Rua Cônego Mendonça, 352",
+    district: "Centro, Girassol Center, Loja 16",
     city: "Codó",
     state: "MA",
     zip: "65400-000",
-    full: "Rua Cônego Medonça, 352 | Girassol Center I – Box 16 | Centro – Codó (MA)",
-    mapsQuery: "Rua Cônego Medonça, 352, Girassol Center I, Box 16, Centro, Codó - MA",
+    full: "Rua Cônego Mendonça, 352 | Centro, Girassol Center, Loja 16 | Codó - MA",
+    mapsQuery: "Rua Cônego Mendonça, 352, Centro, Girassol Center, Loja 16, Codó - MA",
   },
 
   social: {

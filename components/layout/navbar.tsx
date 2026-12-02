@@ -29,7 +29,12 @@ export function Navbar() {
         )}
       >
         <div className="container-max flex h-18 items-center justify-between gap-4 md:h-20">
-          <Logo />
+          <div className="flex shrink-0 flex-col items-start gap-0.5">
+            <Logo />
+            <span className="pl-0.5 text-[8.5px] leading-none font-medium tracking-[0.22em] text-gold-400/75 uppercase md:hidden">
+              {siteConfig.lawyer.oab}
+            </span>
+          </div>
 
           <nav aria-label="Navegação principal" className="hidden items-center gap-1 lg:flex">
             {navigation.map((item) => {
