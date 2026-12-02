@@ -13,7 +13,7 @@ export function buildMetadata({
   title,
   description,
   path = "/",
-  image = "/images/og-whatsapp.png",
+  image = "/images/og-cover.png",
   baseUrl,
 }: MetadataProps = {}): Metadata {
   const resolvedTitle = title
