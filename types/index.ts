@@ -46,15 +46,6 @@ export type TimelineStep = {
   icon: LucideIcon;
 };
 
-export type Testimonial = {
-  name: string;
-  role: string;
-  location: string;
-  rating: number;
-  quote: string;
-  initials: string;
-};
-
 export type FaqItem = {
   question: string;
   answer: string;

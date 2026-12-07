@@ -19,7 +19,6 @@ export const sectionIds = {
   diferenciais: "diferenciais",
   comoFunciona: "como-funciona",
   servicos: "servicos",
-  depoimentos: "depoimentos",
   galeria: "galeria",
   faq: "faq",
   ebook: "ebook",

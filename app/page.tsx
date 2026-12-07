@@ -5,7 +5,6 @@ import { Profile } from "@/components/sections/profile";
 import { Areas } from "@/components/sections/areas";
 import { Diferenciais } from "@/components/sections/diferenciais";
 import { HowItWorks } from "@/components/sections/how-it-works";
-import { Testimonials } from "@/components/sections/testimonials";
 import { Ebook } from "@/components/sections/ebook";
 import { Gallery } from "@/components/sections/gallery";
 import { Faq } from "@/components/sections/faq";
@@ -22,7 +21,6 @@ export default function Home() {
       <Areas />
       <Diferenciais />
       <HowItWorks />
-      <Testimonials />
       <Ebook />
       <Gallery />
       <Faq />
